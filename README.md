@@ -6,6 +6,10 @@ No Tower. No Electricity. No Company. Only People = Network. Hardware can be sol
 **No Tower. No Electricity. No Company. Only People = Network.**
 **بدون برج. بدون كهرباء. بدون شركة. الناس فقط = الشبكة.**
 
+
+![Design](wsm.png)
+![Blueprint](blueprint.png)
+
 ---
 ### Rules / القواعد
 1. **Hardware can be sold** - Mobile can be sold for 1000 Rs.
